@@ -1,0 +1,10 @@
+.regist-container {
+    height: 100vh;
+    background: linear-gradient(to right, #11998e, #38ef7d);
+}
+
+.register-card {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+}
