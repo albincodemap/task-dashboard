@@ -1,0 +1,6 @@
+Backend Startup Log
+
+Server running on port 5000
+MongoDB connected
+
+Status: Server started without errors.

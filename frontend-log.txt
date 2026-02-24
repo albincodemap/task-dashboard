@@ -1,0 +1,6 @@
+Frontend Startup Log
+
+VITE v7.3.1   ready in 997 ms
+Local URL:   http://localhost:5173/
+
+Status: Frontend running without errors.
