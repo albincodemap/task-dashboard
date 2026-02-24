@@ -33,19 +33,24 @@
 
 # 📂 Project Structure
 
-backend/
-├── controllers/
-├── middleware/
-├── models/
-├── routes/
-├── server.js
-
-frontend/
-├── components/
-├── pages/
-├── services/
-├── App.js
-├── index.js
+task-dashboard/
+|
+|--- backend/
+|  |-- models/
+|  |-- routes/
+|  |-- middleware/
+|  |-- config/
+|  |-- server.js
+|
+|--- frontend/
+|  |-- src/
+|  |-- components/
+|  |-- pages/
+|  |-- services/
+| 
+|--- server-log.txt
+|--- frontend-log.txt
+|--- README.md
 
 ---
 
@@ -53,7 +58,8 @@ frontend/
 
 ### 1. Clone Repository
 
-git clone <repo-url>
+git clone https://github.com/albincodemap/task-dashboard.git
+cd task-dashboard
 
 ---
 
